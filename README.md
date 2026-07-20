@@ -613,6 +613,7 @@ Connect AI agents (Claude / Cursor / ChatGPT / Codex) directly to blockchain dat
 | **Chainlink Feeds MCP** | Chainlink | Real-time decentralized prices | 🟢 Live | [Chainlink MCP](https://github.com/kukapay/chainlink-feeds-mcp) |
 | **DexScreener Trending MCP** | DexScreener | Trending tokens feed | 🟢 Live | [DexScreener MCP](https://github.com/kukapay/dexscreener-trending-mcp) |
 | **Dappier MCP** | Dappier | Real-time crypto + finance content | 🟢 Live | [Dappier MCP](https://github.com/DappierAI/dappier-mcp) |
+| **AgentServices** | AgentServices | 54 crypto/market data APIs (prices, DeFi, whale flows, on-chain intel), x402 micropayments, 37 MCP tools | 🟢 Live | [agentservices.to](https://agentservices.to) |
 
 ---
 
