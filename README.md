@@ -268,6 +268,7 @@ For Ethereum, Base, Arbitrum, Optimism, Polygon, BSC, Avalanche, and other EVM c
 | ⚡ **CoinMarketCap API** | The original, broad market intelligence + DEX API | ✅ Basic | 🟢 Live | [coinmarketcap.com/api](https://coinmarketcap.com/api/) |
 | **CryptoCompare** | OHLC, news, social data | ✅ | 🟢 Live | [cryptocompare.com](https://www.cryptocompare.com/api) |
 | **Messari API** | Institutional research + protocol metrics | Limited | 🟢 Live | [messari.io/api](https://messari.io/api) |
+| 🆕 **Northstar** | USD pair-averages from live exchanges, candles, proxied chain | ✅ Sandbox | 🟢 Live | [crypto.daan.gg](https://crypto.daan.gg/developers/docs) |
 | **Kaiko** | Institutional, regulated-grade data | Paid | 🟢 Live | [kaiko.com](https://www.kaiko.com) |
 | **Amberdata** | Institutional crypto data + DeFi | Paid | 🟢 Live | [amberdata.io](https://www.amberdata.io) |
 | **CoinAPI** | Unified crypto market data API | ✅ Trial | 🟢 Live | [coinapi.io](https://www.coinapi.io) |
